@@ -3,151 +3,119 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Verbena, casa de fiestas</title>
-<meta name="description" content="Patio, salón y jardín para bodas, XV años, cumpleaños y eventos de empresa en Querétaro. Arma tu fiesta y calcula el costo.">
-<meta property="og:title" content="Verbena, casa de fiestas">
-<meta property="og:description" content="Patio, salón y jardín para celebrar en Querétaro. Arma tu fiesta y calcula el costo.">
+<title>Verbena, casa de recepciones</title>
+<meta name="description" content="Casa de recepciones en el centro de Querétaro. Patio, salón y jardín para bodas, aniversarios y cenas de empresa, con un solo evento por día.">
+<meta property="og:title" content="Verbena, casa de recepciones">
+<meta property="og:description" content="Patio, salón y jardín en el centro de Querétaro, con un solo evento por día.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=1200&h=630&fit=crop&q=75">
-<meta name="theme-color" content="#4b0a2a">
+<meta property="og:image" content="https://images.unsplash.com/photo-1561912774-79769a0a0a7a?w=1200&h=630&fit=crop&q=75">
+<meta name="theme-color" content="#1d0d12">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;700&family=Yeseva+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a class="skip" href="#contenido">Ir al contenido</a>
-
-<div class="hero" id="inicio" data-h="tarde">
-  <svg id="scene" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Ilustración del patio de Verbena: arcos, bugambilias, papel picado, luces y una mesa larga puesta"></svg>
+<div class="hero" id="inicio">
+  <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=2200&q=80&auto=format" alt="Pareja de novios a contraluz con un ramo de rosas claras y follaje" fetchpriority="high">
   <header>
-    <a class="logo" href="#inicio"><img src="favicon.svg" alt="" width="38" height="38">Verbena</a>
+    <a class="logo" href="#inicio"><svg viewBox="-36 -36 72 72" width="34" height="34" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><circle cy="-17" r="16"/><circle cx="16.2" cy="-5.3" r="16"/><circle cx="10" cy="13.8" r="16"/><circle cx="-10" cy="13.8" r="16"/><circle cx="-16.2" cy="-5.3" r="16"/></g></svg>Verbena</a>
     <button id="menuBtn" aria-expanded="false" aria-controls="menu">Menú</button>
-    <nav id="menu" aria-label="Principal">
-      <a href="#espacios">Espacios</a>
-      <a href="#celebraciones">Celebraciones</a>
-      <a href="#incluye">Qué incluye</a>
-      <a href="#visita">Ubicación</a>
-      <a class="btn small" href="#planea">Arma tu fiesta</a>
-    </nav>
+    <nav id="menu" aria-label="Principal"><a href="#espacios">Espacios</a><a href="#recepciones">Recepciones</a><a href="#servicio">Servicio</a><a href="#visita">Visitas</a><a href="#cotizacion">Solicitar cotización</a></nav>
   </header>
   <div class="heroText">
-    <h1>Un patio entero para celebrar</h1>
-    <p>Verbena es una casona en el centro de Querétaro con patio, salón y jardín. Tú traes el motivo y nosotros ponemos la mesa.</p>
-    <div class="row"><a class="btn" href="#planea">Arma tu fiesta</a><a class="btn ghost" href="#espacios">Ver los espacios</a></div>
+    <h1>Una casa reservada para usted</h1>
+    <p>Recepciones privadas en una casona del centro de Querétaro. Recibimos un solo evento por día.</p>
+    <a class="btn light" href="#cotizacion">Solicitar cotización</a>
   </div>
-  <fieldset class="hours">
-    <legend>Cambia la hora en el patio</legend>
-    <label><input type="radio" name="h" value="dia" id="h-dia"><span>Mediodía</span></label>
-    <label><input type="radio" name="h" value="tarde" id="h-tarde" checked><span>Atardecer</span></label>
-    <label><input type="radio" name="h" value="noche" id="h-noche"><span>Noche</span></label>
-  </fieldset>
 </div>
 
 <main id="contenido">
 <section class="band intro">
-  <h2>Aquí las fiestas duran lo que tienen que durar</h2>
+  <h2>La casa, el servicio y el tiempo son enteramente suyos</h2>
   <div>
-    <p>Rentamos la casa a un solo evento por día. El montaje empieza por la mañana sin prisas, nadie espera a que salga la fiesta anterior y la música sigue hasta las 2:00.</p>
+    <p>El montaje comienza a las nueve de la mañana y la velada puede extenderse hasta las dos. Entre ambas horas, todo el equipo atiende únicamente a sus invitados.</p>
+    <p>Verbena dispone de tres espacios que pueden usarse por separado o en secuencia, para recibir de 20 a 350 personas.</p>
+  </div>
+</section>
+
+<section class="spaces" id="espacios" aria-label="Espacios"></section>
+
+<section class="band" id="recepciones">
+  <h2>Recepciones</h2>
+  <div class="recs" id="recs"></div>
+</section>
+
+<section class="service" id="servicio">
+  <img src="https://images.unsplash.com/photo-1561912774-79769a0a0a7a?w=1500&q=80&auto=format" alt="Mesa de banquete con mantel blanco, cristalería y rosas" loading="lazy">
+  <div class="band">
+    <h2>Incluido en la renta</h2>
     <dl>
-      <div><dt>Invitados</dt><dd>20 a 350</dd></div>
-      <div><dt>Espacios</dt><dd>3</dd></div>
-      <div><dt>Eventos por día</dt><dd>1</dd></div>
+      <div><dt>Coordinación</dt><dd>Una persona responsable, desde la primera visita hasta el cierre.</dd></div>
+      <div><dt>Mesa</dt><dd>Mobiliario, mantelería, vajilla y cristalería para todos sus invitados.</dd></div>
+      <div><dt>Ambiente</dt><dd>Iluminación de la casa y sonido ambiental en los tres espacios.</dd></div>
+      <div><dt>Suite privada</dt><dd>Disponible desde las diez de la mañana para prepararse con calma.</dd></div>
+      <div><dt>Llegada</dt><dd>Valet, 60 lugares de estacionamiento y acceso con rampas en planta baja.</dd></div>
+      <div><dt>Lluvia</dt><dd>Velaria en el patio y el salón a su disposición, sin costo adicional.</dd></div>
     </dl>
   </div>
 </section>
 
-<section class="spaces" id="espacios">
-  <div class="picado" aria-hidden="true"></div>
-  <div class="band">
-    <h2>Tres espacios, cada uno con su carácter</h2>
-    <div class="panels" id="panels"></div>
-    <div class="detail" id="detail" aria-live="polite"></div>
-  </div>
-</section>
-
-<section class="band parties" id="celebraciones">
-  <h2>¿Qué vamos a celebrar?</h2>
-  <div class="mosaic" id="mosaic"></div>
-</section>
-
-<section class="incl" id="incluye">
-  <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=1200&q=75" alt="Tres cocteles con fruta y hierbabuena sobre la barra" loading="lazy">
-  <div class="band">
-    <h2>Lo que ya viene con la casa</h2>
-    <ul>
-      <li><b>Mobiliario completo</b>Mesas, sillas, mantelería, vajilla y cristalería para todos tus invitados.</li>
-      <li><b>Coordinación</b>Una persona de nuestro equipo te acompaña desde la primera visita hasta el último baile.</li>
-      <li><b>Luz y sonido de ambiente</b>Guirnaldas en el patio, candiles en el salón y bocinas en toda la casa.</li>
-      <li><b>Suite para arreglarse</b>Espejos, regadera y café, disponible desde las 10:00.</li>
-      <li><b>Accesos y estacionamiento</b>Rampas en toda la planta baja y 60 lugares con valet.</li>
-      <li><b>Plan de lluvia</b>El patio se cubre con velaria y el salón queda reservado para ti.</li>
-    </ul>
-    <p>Banquete, barra, DJ y flores se agregan aparte, o puedes traer a tus propios proveedores sin pagar descorche.</p>
-  </div>
-</section>
-
-<section class="plan" id="planea">
-  <div class="picado" aria-hidden="true"></div>
-  <div class="band">
-    <h2>Arma tu fiesta</h2>
-    <p class="lead">Mueve las opciones y mira cómo se acomoda el lugar. El total es un estimado en pesos mexicanos, con IVA.</p>
-    <div class="planner">
-      <form id="form">
-        <div class="two">
-          <label for="tipo">Celebración<select id="tipo"><option>Boda</option><option>XV años</option><option>Cumpleaños</option><option>Evento de empresa</option><option>Otra celebración</option></select></label>
-          <label for="fecha">Fecha<input type="date" id="fecha"></label>
-        </div>
-        <label for="inv">Invitados <output id="invOut" for="inv">120</output><input type="range" id="inv" min="20" max="350" step="5" value="120"></label>
-        <fieldset><legend>Espacio</legend><div class="opts" id="optsEsp"></div></fieldset>
-        <fieldset><legend>Agrega lo que necesites</legend><div class="opts extras" id="optsExt"></div></fieldset>
-      </form>
-      <div class="result">
-        <figure>
-          <svg id="plano" viewBox="0 0 600 420" role="img" aria-labelledby="planoCap"></svg>
-          <figcaption id="planoCap"></figcaption>
-        </figure>
-        <div class="bill">
-          <div id="lines"></div>
-          <p class="total"><span>Total estimado</span><strong id="total" aria-live="polite"></strong></p>
-          <p class="fine" id="nota"></p>
-          <div class="row"><a class="btn" id="wa" target="_blank" rel="noopener">Compartir por WhatsApp</a><button class="btn ghost" id="copy" type="button">Copiar resumen</button></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="visit" id="visita">
+<section class="quote" id="cotizacion">
   <div class="band">
     <div>
-      <h2>Ven a conocer la casa</h2>
-      <p>Las visitas duran unos 40 minutos. Te enseñamos los tres espacios, revisamos fechas y pruebas algo de la cocina.</p>
-      <dl>
-        <div><dt>Dirección</dt><dd>Callejón de las Verbenas 14, Centro Histórico, Querétaro, México</dd></div>
-        <div><dt>Visitas</dt><dd>Martes a sábado, de 11:00 a 19:00</dd></div>
-        <div><dt>Teléfono</dt><dd>442 555 0114</dd></div>
-      </dl>
+      <h2>Solicite su cotización</h2>
+      <p>Indique los datos generales y la propuesta se redacta al momento. Los importes son estimados en pesos mexicanos, con IVA.</p>
+      <form id="form">
+        <label for="nombre" class="full">Nombre<input id="nombre" type="text" autocomplete="name" maxlength="60"></label>
+        <label for="tipo">Recepción<select id="tipo"><option>Boda</option><option>Quince años</option><option>Aniversario</option><option>Cena de empresa</option><option value="Recepción">Otra</option></select></label>
+        <label for="fecha">Fecha<input id="fecha" type="date"></label>
+        <label for="espacio">Espacio<select id="espacio"></select></label>
+        <label for="inv">Invitados<input id="inv" type="number" min="20" max="350" step="1" value="120" inputmode="numeric"></label>
+        <p class="full msg" id="msg" role="status"></p>
+        <fieldset class="full"><legend>Servicios adicionales</legend><div id="extras"></div></fieldset>
+      </form>
     </div>
-    <div class="faq">
-      <h3>Antes de venir</h3>
-      <details open><summary>¿Cómo aparto mi fecha?</summary><p>Con el 30% de la renta y el contrato firmado. El resto se liquida 15 días antes del evento.</p></details>
-      <details><summary>¿Puedo cambiar la fecha?</summary><p>Sí, una vez y sin costo, si avisas con al menos 60 días y el nuevo día está libre.</p></details>
-      <details><summary>¿Pueden ir niños y mascotas?</summary><p>Los niños siempre. Las mascotas son bienvenidas en el patio y el jardín.</p></details>
-      <details><summary>¿Cuántas horas incluye la renta?</summary><p>Ocho horas de evento, más el montaje desde las 9:00 y dos horas para recoger.</p></details>
-    </div>
+    <article class="letter" aria-label="Propuesta">
+      <p class="mark">Verbena</p>
+      <p id="saludo"></p>
+      <p id="cuerpo"></p>
+      <table><tbody id="lineas"></tbody><tfoot><tr><th scope="row">Total estimado</th><td id="total"></td></tr></tfoot></table>
+      <p class="fine" id="nota"></p>
+      <div class="row"><a class="btn" id="wa" target="_blank" rel="noopener">Enviar por WhatsApp</a><button class="btn line" id="copy" type="button">Copiar propuesta</button></div>
+    </article>
+  </div>
+</section>
+
+<section class="band visit" id="visita">
+  <div>
+    <h2>Visitas privadas</h2>
+    <p>Le recibimos con cita para recorrer la casa, revisar fechas y conocer la propuesta de cocina. El recorrido toma unos 40 minutos.</p>
+    <dl>
+      <div><dt>Dirección</dt><dd>Callejón de las Verbenas 14, Centro Histórico, Querétaro, México</dd></div>
+      <div><dt>Horario</dt><dd>Martes a sábado, de 11:00 a 19:00</dd></div>
+      <div><dt>Teléfono</dt><dd>442 555 0114</dd></div>
+    </dl>
+  </div>
+  <div>
+    <h3>Condiciones de reserva</h3>
+    <dl>
+      <div><dt>Anticipo</dt><dd>30% de la renta y contrato firmado. El saldo se liquida 15 días antes del evento.</dd></div>
+      <div><dt>Cambio de fecha</dt><dd>Una vez y sin costo, con 60 días de aviso y sujeto a disponibilidad.</dd></div>
+      <div><dt>Duración</dt><dd>Ocho horas de evento, además del montaje y dos horas para recoger.</dd></div>
+      <div><dt>Proveedores</dt><dd>Puede traer a los suyos. No se cobra descorche.</dd></div>
+    </dl>
   </div>
 </section>
 </main>
 
-<footer>
-  <div class="band">
-    <p class="big">Verbena</p>
-    <nav aria-label="Pie de página"><a href="#espacios">Espacios</a><a href="#celebraciones">Celebraciones</a><a href="#incluye">Qué incluye</a><a href="#planea">Arma tu fiesta</a><a href="#visita">Ubicación</a></nav>
-    <p class="fine">Sitio de demostración: Verbena es un lugar ficticio, y su dirección, teléfono y precios son de ejemplo. Fotografías de <a href="https://unsplash.com">Unsplash</a>.</p>
-  </div>
-</footer>
+<footer><div class="band">
+  <a class="logo" href="#inicio">Verbena</a>
+  <nav aria-label="Pie de página"><a href="#espacios">Espacios</a><a href="#recepciones">Recepciones</a><a href="#servicio">Servicio</a><a href="#cotizacion">Cotización</a><a href="#visita">Visitas</a></nav>
+  <p class="fine">Sitio de demostración: Verbena es un lugar ficticio, y su dirección, teléfono y precios son de ejemplo. Fotografías de <a href="https://unsplash.com">Unsplash</a>.</p>
+</div></footer>
 <script src="app.js"></script>
 </body>
 </html>
